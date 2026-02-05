@@ -1,0 +1,189 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  
+}
+
+/* header top */
+ul {
+  list-style-type: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+  padding: 0;
+  line-height: 0.8;
+}
+
+.container {
+  width: 1320px;
+  margin: 0 auto;
+}
+
+.headertop {
+  padding-top: 7px;
+  padding-bottom: 6px;
+  background: #ff1e1e;
+}
+
+.flex {
+  display: flex;
+  justify-content: space-between;
+}
+
+.topText {
+  display: flex;
+  justify-content: space-between;
+  width: 300px;
+  color: #fff;
+}
+
+.left p {
+  font-size: 16px;
+  color: white;
+  font-weight: 500;
+}
+
+.left h5 {
+  font-size: 16px;
+  color: white;
+  font-weight: 500;
+}
+
+/* header top */
+
+/* header part  */
+
+.headerPart {
+  padding-top: 40px;
+  padding-bottom: 40px;
+}
+.flexPartHeader {
+  display: flex;
+  justify-content: space-between;
+}
+
+.flexUl {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+}
+.hrightLi {
+    height: 47px;
+    width: 47px;
+    border-radius: 100%;
+    background: #ff1e1e;
+    color: white;
+    align-items: center;
+    padding: 14px;
+}
+/* header part */
+
+/* Benner Part  */
+.banner{
+    background-image: url(Images/bennerBGT.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-top: 193px;
+    padding-bottom: 171px;
+    width: 1676px;
+    margin: 0 auto;
+    border-radius: 10px;
+}
+
+.flexBanner{
+    display: flex;
+    justify-content: space-between;
+    width: 561px;
+}
+
+.leftBanner h4{
+    color: #FF7E31;
+    font-weight: 600;
+    font-size: 42px;
+    font-style: italic;
+    padding-bottom: 12px;
+}
+
+.leftBanner h1{
+    color: white;
+    font-weight: 700;
+    font-size: 92px;
+    padding-bottom: 100px;
+}
+
+.flexBtn{
+    display: flex;
+    gap: 20px;
+}
+
+.flexBtn button{
+    padding: 16px 32px;
+    font-size: 18px;
+    color: #CF0000;
+    background: white;
+    border-radius: 41.5px;
+    transition: 500ms;
+    border: 1px #CF0000;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.flexBtn button:hover{
+    color: white;
+    background: #CF0000;
+}
+
+/* Benner Part  */
+
+/* Achievements part start */
+
+.achievements{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+.achievementsTitle{
+    padding-bottom: 60px;
+}
+
+.achievementsTitle h3{
+    color: #1F1E1E;
+    font-weight: 700;
+    font-size: 48px;
+    text-align: center;
+}
+
+.spanColor{
+    color: #CB2D3E;
+    font-style: italic;
+}
+
+.achievementsFlex{
+    display: flex;
+    justify-content: space-between;
+}
+
+.achievementsOne{
+    text-align: center;
+}
+
+.achievementsOne h3{
+    color: #E6333D;
+    font-size: 72px;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+
+.achievementsOne p{
+    color: #000000;
+    font-size: 24px;
+    font-weight: 500;
+}
+/* Achievements part end */
